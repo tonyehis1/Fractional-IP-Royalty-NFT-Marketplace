@@ -175,7 +175,6 @@
         (ok listing-id)
     )
 )
-
 ;; Buy fractions from listing
 (define-public (buy-fractions (listing-id uint) (fraction-amount uint))
     (let
