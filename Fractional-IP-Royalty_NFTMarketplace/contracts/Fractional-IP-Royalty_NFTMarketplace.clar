@@ -268,7 +268,6 @@
         (ok new-distribution-id)
     )
 )
-
 ;; Claim royalties for owned fractions
 (define-public (claim-royalties (ip-id uint) (distribution-id uint))
     (let
