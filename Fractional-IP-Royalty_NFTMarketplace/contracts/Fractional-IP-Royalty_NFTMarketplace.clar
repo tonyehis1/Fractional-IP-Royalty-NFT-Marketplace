@@ -140,7 +140,6 @@
         (ok ip-id)
     )
 )
-
 ;; List fractions for sale
 (define-public (list-fractions 
     (ip-id uint)
