@@ -96,7 +96,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new IP asset with fractions
 (define-public (create-ip-asset 
     (title (string-ascii 100))
