@@ -235,7 +235,6 @@
         (ok true)
     )
 )
-
 ;; Distribute royalties to an IP asset
 (define-public (distribute-royalties (ip-id uint) (amount uint))
     (let
