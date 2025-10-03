@@ -332,7 +332,6 @@
 )
 
 ;; Read-only Functions
-
 ;; Get IP asset details
 (define-read-only (get-ip-asset (ip-id uint))
     (ok (map-get? ip-assets ip-id))
