@@ -61,7 +61,6 @@
         created-at: uint
     }
 )
-
 ;; Royalty Distribution Pool
 (define-map royalty-pools
     uint
