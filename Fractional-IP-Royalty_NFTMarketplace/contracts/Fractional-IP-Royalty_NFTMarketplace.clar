@@ -70,7 +70,6 @@
         distribution-id: uint
     }
 )
-
 ;; Track claimed royalties per distribution
 (define-map royalty-claims
     {ip-id: uint, distribution-id: uint, owner: principal}
