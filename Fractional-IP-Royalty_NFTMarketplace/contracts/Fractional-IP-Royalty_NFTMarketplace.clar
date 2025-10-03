@@ -85,7 +85,6 @@
         (var-get timestamp-counter)
     )
 )
-
 ;; Calculate platform fee
 (define-private (calculate-fee (amount uint))
     (/ (* amount platform-fee) fee-denominator)
