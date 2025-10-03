@@ -303,7 +303,6 @@
         (ok owner-share)
     )
 )
-
 ;; Transfer fractions directly (P2P)
 (define-public (transfer-fractions 
     (ip-id uint)
