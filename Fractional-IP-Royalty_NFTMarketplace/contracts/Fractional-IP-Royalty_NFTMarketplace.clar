@@ -49,7 +49,6 @@
     {ip-id: uint, owner: principal}
     uint
 )
-
 ;; Marketplace Listings
 (define-map listings
     uint
