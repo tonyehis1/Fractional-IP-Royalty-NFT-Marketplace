@@ -222,7 +222,6 @@
         (ok true)
     )
 )
-
 ;; Cancel a listing
 (define-public (cancel-listing (listing-id uint))
     (let
